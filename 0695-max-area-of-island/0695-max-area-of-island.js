@@ -14,17 +14,19 @@ var maxAreaOfIsland = function (grid) {
         grid[row][col] = 0
         let countIsland = 1;
 
-        countIsland += dfs(row-1,col);
-        countIsland += dfs(row+1,col);
-        countIsland += dfs(row,col-1);
-        countIsland += dfs(row,col+1);
+        countIsland += dfs(row - 1, col);
+        countIsland += dfs(row + 1, col);
+        countIsland += dfs(row, col - 1);
+        countIsland += dfs(row, col + 1);
 
         return countIsland;
     }
 
-    for(let row = 0 ; row < grid.length ; row++) {
-        for(let col = 0 ; col < grid[row].length ;col++) {
-            maxArea = Math.max(maxArea,dfs(row,col))
+    for (let row = 0; row < grid.length; row++) {
+        for (let col = 0; col < grid[row].length; col++) {
+            if (grid[row][col] === 1) {
+                maxArea = Math.max(maxArea, dfs(row, col))
+            }
         }
     }
     return maxArea
