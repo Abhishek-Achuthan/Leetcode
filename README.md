@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/Abhishek-Achuthan/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0643-maximum-average-subarray-i](https://github.com/Abhishek-Achuthan/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/Abhishek-Achuthan/Leetcode/tree/master/0645-set-mismatch) |
+| [0695-max-area-of-island](https://github.com/Abhishek-Achuthan/Leetcode/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/Abhishek-Achuthan/Leetcode/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/Abhishek-Achuthan/Leetcode/tree/master/0735-asteroid-collision) |
 | [0745-find-smallest-letter-greater-than-target](https://github.com/Abhishek-Achuthan/Leetcode/tree/master/0745-find-smallest-letter-greater-than-target) |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/Abhishek-Achuthan/Leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Abhishek-Achuthan/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Abhishek-Achuthan/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0695-max-area-of-island](https://github.com/Abhishek-Achuthan/Leetcode/tree/master/0695-max-area-of-island) |
 | [0841-keys-and-rooms](https://github.com/Abhishek-Achuthan/Leetcode/tree/master/0841-keys-and-rooms) |
 | [0872-leaf-similar-trees](https://github.com/Abhishek-Achuthan/Leetcode/tree/master/0872-leaf-similar-trees) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Abhishek-Achuthan/Leetcode/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -286,12 +288,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Abhishek-Achuthan/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0695-max-area-of-island](https://github.com/Abhishek-Achuthan/Leetcode/tree/master/0695-max-area-of-island) |
 | [0841-keys-and-rooms](https://github.com/Abhishek-Achuthan/Leetcode/tree/master/0841-keys-and-rooms) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Abhishek-Achuthan/Leetcode/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Abhishek-Achuthan/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
 |  |
 | ------- |
+| [0695-max-area-of-island](https://github.com/Abhishek-Achuthan/Leetcode/tree/master/0695-max-area-of-island) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Abhishek-Achuthan/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
@@ -304,4 +308,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Abhishek-Achuthan/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Abhishek-Achuthan/Leetcode/tree/master/0142-linked-list-cycle-ii) |
+## Matrix
+|  |
+| ------- |
+| [0695-max-area-of-island](https://github.com/Abhishek-Achuthan/Leetcode/tree/master/0695-max-area-of-island) |
 <!---LeetCode Topics End-->
